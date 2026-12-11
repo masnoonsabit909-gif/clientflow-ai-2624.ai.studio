@@ -1,0 +1,6 @@
+{
+  "name": "CLIENTFLOW AI",
+  "description": "Every Client. Every Project. Under Control. Commercial subscription-based client, CRM, project, invoice, proposal, and AI operations platform for freelancers, agencies, and consultants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
